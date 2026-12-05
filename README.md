@@ -4,8 +4,8 @@ Supports des deux sessions de l'Atelier IA, animées par **Rayan Haddi** pour l'
 
 | Session | Thème | Présentation | Pratique |
 |---|---|---|---|
-| **1** | Initiation à l'IA : comment un réseau de neurones apprend et voit | [▶ Ouvrir la présentation](https://ieee-sb-emsi-marrakech.github.io/Atelier-IA/session-1/presentation.html) | [Atelier sur Google Colab](https://vnullptr.github.io/atelier-ia-vision/) |
-| **2** | Au-delà du modèle : comment on construit un système IA | [▶ Ouvrir la présentation](https://ieee-sb-emsi-marrakech.github.io/Atelier-IA/session-2/presentation.html) | Démo : bientôt disponible |
+| **1** | Initiation à l'IA : comment un réseau de neurones apprend et voit | [Ouvrir la présentation](https://ieee-sb-emsi-marrakech.github.io/Atelier-IA/session-1/presentation.html) | [Atelier sur Google Colab](https://vnullptr.github.io/atelier-ia-vision/) |
+| **2** | Au-delà du modèle : comment on construit un système IA | [Ouvrir la présentation](https://ieee-sb-emsi-marrakech.github.io/Atelier-IA/session-2/presentation.html) | Démo : bientôt disponible |
 
 > Les présentations s'ouvrent directement dans le navigateur. Si un lien ne marche pas, télécharge le fichier `presentation.html` du dossier de la session et ouvre-le.
 
