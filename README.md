@@ -20,24 +20,23 @@ Une introduction visuelle aux réseaux de neurones, sans maths compliquées, pui
 
 ### La présentation : comment une machine reconnaît un chiffre
 
-- **Le problème** : impossible d'écrire à la main les règles pour reconnaître un « 3 ».
-- **Une image, c'est des nombres** : 28 × 28 = 784 pixels, chacun entre 0 et 1.
-- **Le neurone** : une somme pondérée des entrées, plus un biais, puis une activation.
-- **Les activations** : ReLU, sigmoïde et softmax, et le rôle de chacune.
-- **Les couches** : chaque couche combine les motifs trouvés par la précédente.
-- **La réponse** : dix neurones de sortie, un par chiffre ; le plus allumé gagne.
+- **Le problème**
+- **Une image, c'est des nombres** 
+- **Le neurone**
+- **Les activations**
+- **Les couches**
+- **La réponse**
 - **L'entraînement** :
-  - les poids partent au hasard ;
-  - la **perte** mesure à quel point le réseau se trompe ;
-  - la **descente de gradient** ajuste les poids pour la faire baisser ;
-  - la **rétropropagation** calcule la responsabilité de chaque poids dans l'erreur.
-- **La convolution et les CNN** : un petit filtre qui glisse sur l'image pour détecter des bords et des formes.
-- **Sûr de lui, et faux** : un modèle peut se tromper avec 97 % de confiance.
+  - les poids partent au hasard
+  - la **perte**
+  - la **descente de gradient** 
+  - la **rétropropagation** 
+- **La convolution et les CNN** 
 
 ### L'atelier : deux versions sur Google Colab
 
-- **Version découverte**, sans code : on fait tourner de vraies IA de vision (YOLO, CLIP, OCR) en changeant des réglages, jusqu'à créer sa propre appli web avec Gradio.
-- **Version codeur**, en Python : des exercices du plus simple au plus costaud, jusqu'à coder son propre réseau de neurones.
+- **Version découverte**, sans code.
+- **Version codeur**, en Python.
 
 👉 **Ouvrir les notebooks de l'atelier :** https://vnullptr.github.io/atelier-ia-vision/ (choisis ta version, puis le notebook s'ouvre dans Google Colab).
 
@@ -55,28 +54,26 @@ Derrière chaque assistant IA se cache une architecture, pas juste un modèle. C
 ### Les modèles
 
 - **LLM** :
-  - pre-training, post-training (SFT) et RLHF ;
-  - tokens, next-token prediction, context window, temperature ;
-  - ce qu'un LLM seul ne sait pas faire.
+  - pre-training, post-training (SFT) et RLHF
+  - tokens, next-token prediction, context window, temperature
 - **Inference** :
-  - training vs inference ;
-  - prefill et decode (TTFT, TPOT, throughput) ;
-  - la mémoire : paramètres et KV cache ;
+  - training vs inference 
+  - prefill et decode (TTFT, TPOT, throughput) 
+  - la mémoire : paramètres et KV cache 
   - pourquoi les GPU (bande passante mémoire), et comment on sert un modèle (batching, vLLM, Ollama, llama.cpp).
 - **Rendre les modèles petits** :
   - **quantization** (FP16 → INT8 → INT4, formats GGUF, AWQ, GPTQ) et son compromis qualité / mémoire ;
   - **distillation** (teacher → student, l'exemple DeepSeek-R1) ;
   - les **small language models** et ce qu'ils font bien.
 - **Actu** :
-  - GPT-6 Astra modifie 0,016 % des poids d'un petit modèle Qwen, et son score en maths passe de 7,9 % à 48,1 % ;
-  - en réalité, c'était un « loop fix » : la capacité était déjà là.
+  - GPT-6 Astra news
 - **System 1 / System 2** :
   - non-reasoning vs reasoning models (thinking tokens) ;
-  - les **System One models** : des decision models qui répondent en millisecondes (Cloudflare Clef et Clef-flash, Jev).
+  - les **System One models** + Cloudflare news.
 
 ### Les composants d'un système
 
-- **Embeddings** : un texte devient un vecteur, la cosine similarity, les embeddings multimodaux, l'embedding model comme side model.
+- **Embeddings**
 - **Vector databases et RAG** :
   - chunking et indexing ;
   - retrieval (ANN, HNSW) ;
@@ -87,7 +84,7 @@ Derrière chaque assistant IA se cache une architecture, pas juste un modèle. C
   - SFT, preference tuning (DPO), RL fine-tuning ;
   - LoRA / PEFT ;
   - fine-tuning vs distillation.
-- **Tool calling et structured outputs** : comment un LLM demande une action, avec un exemple de tool en JSON.
+- **Tool calling et structured outputs**
 - **Agents** :
   - la boucle ReAct (thought → action → observation) ;
   - planning, short-term et long-term memory ;
@@ -106,15 +103,12 @@ Derrière chaque assistant IA se cache une architecture, pas juste un modèle. C
 
 - **L'architecture complète** d'un système IA hybride.
 - **Local vs cloud** : qualité, coût, latence, hors ligne, données.
-- **On-prem vs à l'étranger** : souveraineté des données et loi 09-08.
+- **On-prem vs à l'étranger** : souveraineté des données
 - **Cas réel, LinkedIn** :
-  - leur assistant IA (routing → retrieval → generation) et ses leçons : 80 % en un mois, puis quatre mois pour dépasser 95 % ;
-  - les erreurs de structured output ;
-  - le coût en latence du raisonnement ;
+  - leur assistant IA 
+  - les erreurs de structured output 
+  - le coût en latence du raisonnement
   - le Hiring Assistant, un système multi-agent en production.
-- **Démo en direct** : un assistant hybride qui envoie chaque question au bon modèle (local ou cloud, rapide ou qui raisonne) et affiche la route prise, la latence, le coût et où sont parties les données.
-
-Pour aller plus loin : *AI Engineering*, Chip Huyen (O'Reilly).
 
 ---
 
@@ -130,3 +124,11 @@ Pour aller plus loin : *AI Engineering*, Chip Huyen (O'Reilly).
     ├── README.md
     └── presentation.html
 ```
+
+---
+
+## Crédits
+
+Contenu, présentations et notebooks réalisés par **Rayan Haddi**, IT & Website Manager de l'IEEE Student Branch EMSI Marrakech.
+
+[LinkedIn](https://www.linkedin.com/in/rayan-haddi/) · [GitHub](https://github.com/vNullptr)
